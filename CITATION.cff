@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "How Portable Are Training Recipes? Matched-Compute, Reliability-First Evaluation, Across Vision and Text, with SAGE Concordance-Aware Optimisation"
+type: software
+authors:
+  - family-names: "Inman-Altass"
+    given-names: "Samuel"
+    orcid: "https://orcid.org/0009-0001-2746-1363"
+repository-code: "https://github.com/SamuelInman-Altass/Matched-Compute-Evaluation-Across-Vision-and-Text-with-SAGE-Concordance-Aware-Optimisation"
+preferred-citation:
+  type: unpublished
+  title: "How Portable Are Training Recipes? Matched-Compute, Reliability-First Evaluation, Across Vision and Text, with SAGE Concordance-Aware Optimisation"
+  authors:
+    - family-names: "Inman-Altass"
+      given-names: "Samuel"
+      orcid: "https://orcid.org/0009-0001-2746-1363"
+  year: 2026
+  notes: "Working paper"
+  url: "https://drive.google.com/file/d/1h8CEOgbI8ZwK2buIx_khWIHh_4nwU7eg/view"

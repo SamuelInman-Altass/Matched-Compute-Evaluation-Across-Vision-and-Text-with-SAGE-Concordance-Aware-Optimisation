@@ -1,0 +1,18 @@
+Copyright (c) 2026 Samuel Inman-Altass. All rights reserved.
+
+This repository and the work it presents (the paper linked from it and the
+code) are shared publicly so that they can be read and cited.
+
+No licence is granted to copy, modify, distribute, publish or otherwise use any
+part of this work, in whole or in part, without the prior written permission of
+the copyright holder.
+
+You are welcome to cite this work. Please cite it as set out in CITATION.cff:
+
+  Samuel Inman-Altass (2026). How Portable Are Training Recipes?
+  Matched-Compute, Reliability-First Evaluation, Across Vision and Text, with
+  SAGE Concordance-Aware Optimisation. Working paper.
+  https://github.com/SamuelInman-Altass/Matched-Compute-Evaluation-Across-Vision-and-Text-with-SAGE-Concordance-Aware-Optimisation
+
+To ask for permission, contact the author through
+https://www.linkedin.com/in/samuel-inman-altass-47b2591b5
